@@ -1,0 +1,4298 @@
+[
+  {
+    "Stats": [
+      954
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0:+d}% to all maximum Resistances"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      9879
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0}% increased [AilmentThreshold|Elemental Ailment Threshold]"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "Monsters have {0}% reduced [AilmentThreshold|Elemental Ailment Threshold]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      6561
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "All Damage from Monsters' Hits can Freeze"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      4795
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "All Damage from Monsters' Hits can Ignite"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      5666
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "[DamageTypes|All Damage] from Monsters' [Hit|Hits] [Contributes|Contributes] to [Poison] Magnitude"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      4794
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "All Damage from Monsters' [Hit|Hits] can [Shock]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      340
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters' [Hit|Hits] are always [Critical|Critical Hits]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      2462
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 1
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "[Runic] Monsters apply a random [Curse] on [Hit]"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 2,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "[Runic] Monsters apply {0} random [Curse] on [Hit]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13554
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "[Runic] Monsters apply Death Geas on Hit"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13555
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "[Runic] Monsters inflict [Petrify|Petrification] for {0} seconds on [Hit]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      19406
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters' [Hit|Hits] [ArmourBreak|Break Armour] equal to {0}% of [Physical|Physical Damage] dealt"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      578
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0}% increased [Attack] Speed while on [LowLife|Low Life]"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "Monsters have {0}% reduced [Attack] Speed while on [LowLife|Low Life]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      7912
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0}% chance to Impale Enemies on Hit with [Attack|Attacks]"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters Impale Enemies on Hit with [Attack|Attacks]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      6929
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0}% chance to Avoid All Damage from [Hit|Hits]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      187
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0}% chance to Avoid being [Chill|Chilled]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      188
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0}% chance to Avoid being [Freeze|Frozen]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      189
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0}% chance to Avoid being [Ignite|Ignited]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      190
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0}% chance to Avoid being [Shock|Shocked]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      5134
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0}% increased Bleeding Duration"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "Monsters have {0}% reduced Bleeding Duration"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      446,
+      195
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          },
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction",
+          "NoFunction"
+        ],
+        "String": "Monsters' Hits always Freeze"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          },
+          {
+            "Item1": 0,
+            "Item2": 0
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction",
+          "NoFunction"
+        ],
+        "String": "Monsters' Hits always Freeze"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          },
+          {
+            "Item1": 0,
+            "Item2": 0
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction",
+          "NoFunction"
+        ],
+        "String": "Monsters' Hits have {0}% chance to Freeze"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      652
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters' Hits have {0}% chance to Shock"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters' Hits always Shock"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      4273
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<nemesismod>{{Monsters are Immune to [Cold] Damage}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      468
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters take {0}% increased Damage"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "Monsters take {0}% reduced Damage"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      3979
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<nemesismod>{{Monsters are Immune to [Fire] Damage}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      4274
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<nemesismod>{{Monsters are Immune to [Lightning] Damage}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      3249
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0}% increased [Poison] Duration"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "Monsters have {0}% reduced [Poison] Duration"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      585
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters [Penetration|Penetrate] {0}% [Resistances|Cold Resistance]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      584
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters [Penetration|Penetrate] {0}% [Resistances|Fire Resistance]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      586
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters [Penetration|Penetrate] {0}% [Resistances|Lightning Resistance]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      3484,
+      2312,
+      2622
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          },
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          },
+          {
+            "Item1": 0,
+            "Item2": 0
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction",
+          "NoFunction",
+          "NoFunction"
+        ],
+        "String": "Monsters cannot inflict [Bleeding|Bleeding]"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          },
+          {
+            "Item1": 0,
+            "Item2": 0
+          },
+          {
+            "Item1": 0,
+            "Item2": 0
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction",
+          "NoFunction",
+          "NoFunction"
+        ],
+        "String": "Monsters' [Attack|Attack] Hits inflict [Bleeding|Bleeding]"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          },
+          {
+            "Item1": 0,
+            "Item2": 0
+          },
+          {
+            "Item1": 0,
+            "Item2": 0
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction",
+          "NoFunction",
+          "NoFunction"
+        ],
+        "String": "Monsters' [Attack|Attack] Hits inflict Bleeding"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          },
+          {
+            "Item1": 0,
+            "Item2": 0
+          },
+          {
+            "Item1": 0,
+            "Item2": 0
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction",
+          "NoFunction",
+          "NoFunction"
+        ],
+        "String": "Monsters' [Attack|Attack] Hits have {0}% chance to inflict [Bleeding|Bleeding]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      8
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Life cannot be [LifeLeech|Leeched] from Monsters"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      9
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Mana cannot be Leeched from Monsters"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      576
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0}% increased Cast Speed while on [LowLife|Low Life]"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "Monsters have {0}% reduced Cast Speed while on [LowLife|Low Life]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      711
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<nemesismod>{{Monsters are Immune to [Chaos] Damage}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      3956
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0}% increased [Critical|Critical Hit] Chance against Enemies on Full Life"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "Monsters have {0}% reduced [Critical|Critical Hit] Chance against Enemies on Full Life"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      574
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters deal {0}% increased Damage while on [LowLife|Low Life]"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "Monsters deal {0}% reduced Damage while on [LowLife|Low Life]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      10063
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters' Hits Overwhelm {0}% Physical Damage Reduction"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      199
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0}% increased [Freeze] Duration"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "Monsters have {0}% reduced [Freeze] Duration"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      700
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters' [Hit|Hits] can't be [Evasion|Evaded]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      2256
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters [Poison] on [Hit]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      3974
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "PerMinuteToPerSecond"
+        ],
+        "String": "Every 4 seconds, [Runic] Monsters Regenerate {0}% of maximum Life over one second"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      4476
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters are [Hexproof]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      18071
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0}% increased [Freeze|Freeze] Buildup"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "Monsters have {0}% reduced [Freeze|Freeze] Buildup"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      17878
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0}% increased [Flammability] [BuffMagnitude|Magnitude]"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "Monsters have {0}% reduced [Flammability] [BuffMagnitude|Magnitude]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      200
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0}% increased [Ignite] Duration"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "Monsters have {0}% reduced [Ignite] Duration"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      774
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters are Immune to [Curse|Curses]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      7934
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0}% increased [Impale] [BuffMagnitude|Magnitude]"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "Monsters have {0}% reduced [Impale] [BuffMagnitude|Magnitude]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      4504
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters kill things with 20% or lower Life on [Hit]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      482
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0:+d}% to maximum Chance to Block [Attack] Damage"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      1087
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0:+d}% Chance to Block [Attack] Damage"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      25
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters deal {0}% increased Damage"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "Monsters deal {0}% increased Damage"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      4355
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters do not grant [Flask] Charges when Slain"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      119
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0}% increased Maximum Life"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "Monsters have {0}% reduced Maximum Life"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      173
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0}% increased Movement Speed"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "Monsters have {0}% reduced Movement Speed"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      71
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0}% increased [Attack] Speed"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "Monsters have {0}% reduced [Attack] Speed"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      214
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0}% increased Cast Speed"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "Monsters have {0}% reduced Cast Speed"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      799
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0}% increased Movement Speed while on [LowLife|Low Life]"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "Monsters have {0}% reduced Movement Speed while on [LowLife|Low Life]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      2486
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "[Hit|Hits] against Monsters cannot be [Critical|Critical Hits]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      17758
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters [Gain] {0}% of Damage as Extra [Chaos] Damage"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      17756
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters [Gain] {0}% of Damage as Extra [Cold] Damage"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      17755
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters [Gain] {0}% of Damage as Extra [Fire] Damage"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      17757
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters [Gain] {0}% of Damage as Extra [Lightning] Damage"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      440
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters gain {0}% of Physical Damage as Extra Chaos Damage"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      732
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<nemesismod>{{Monsters are Immune to [Physical] Damage}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      588
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters Penetrate {0}% Chaos Resistance"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13553
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters' Hits remove {0}% of current [EnergyShield|Energy Shield]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13552
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters' Hits remove {0}% of current Mana"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      7170
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0:+d}% to all [Resistances]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      17879
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters have {0}% increased chance to [Shock]"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "Monsters have {0}% reduced chance to [Shock]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      3419
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "Monsters inflict [Shock] with {0}% increased [BuffMagnitude|Magnitude]"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "Monsters inflict [Shock] with {0}% reduced [BuffMagnitude|Magnitude]"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      148
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{{0}% increased Quantity of Items Found in Excavated Chests}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "<enchanted>{{{0}% reduced Quantity of Items Found in Excavated Chests}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13271
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{{0}% increased Rarity of Items Found in Excavated Chests}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "<enchanted>{{{0}% reduced Rarity of Items Found in Excavated Chests}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13557
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{{0}% increased Quantity of Artifacts found in Excavated Chests}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "<enchanted>{{{0}% reduced Quantity of Artifacts found in Excavated Chests}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13559
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{{0}% increased Quantity of Expedition Logbooks found in Excavated Chests}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "<enchanted>{{{0}% reduced Quantity of Expedition Logbooks found in Excavated Chests}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13584
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain an additional Abyssal Jewel}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain an additional Abyssal Jewel}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13622
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain an additional Sacrifice Fragment}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain additional Sacrifice Fragment}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13626
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain an additional Oil}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain an additional Oil}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13620
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain additional Breach Splinters}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain additional Breach Splinters}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13580
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain additional Currency Items}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain additional Currency Items}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13628
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain additional Simulacrum Splinters}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain additional Simulacrum Splinters}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13582
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain an additional Divination Card}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain an additional Divination Card}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13579
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain an additional Enchanted Item}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain an additional Enchanted Item}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13621
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain an additional Essence}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain an additional Essence}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13623
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain an additional Fossil}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain an additional Fossil}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13609
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain an additional Fractured Item}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain an additional Fractured Item}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13578
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain an additional valuable Gem}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain an additional valuable Gem}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13586
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain an additional Gem}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain an additional Gem}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13619
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain additional Currency Shards}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain additional Currency Shards}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13629
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain an additional Heist Contract}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain an additional Heist Contract}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13581
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain an additional Incubator}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain an additional Incubator}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13607
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain an additional Influenced Item}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain an additional Influenced Item}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13625
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain additional Legion Splinters}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain additional Legion Splinters}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13577
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain an additional Map}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain an additional Map}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13627
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain an additional Catalyst}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain an additional Catalyst}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13616
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain an additional Rare Armour Item}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain an additional Rare Armour Item}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13617
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain an additional Rare [Jewellery] Item}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain an additional Rare [Jewellery] Item}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13618
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain an additional Rare Weapon}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain an additional Rare Weapon}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13583
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain an additional Scarab}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain an additional Scarab}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13624
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain an additional Stacked Deck}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain an additional Stacked Deck}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13587
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain an additional Talisman}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain an additional Talisman}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13585
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain an additional Unique Item}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain an additional Unique Item}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13612
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain additional Broken Circle Artifacts}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain additional Broken Circle Artifacts}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13613
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain additional Black Scythe Artifacts}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain additional Black Scythe Artifacts}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13614
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain additional Order Artifacts}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain additional Order Artifacts}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13615
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests have {0}% chance to contain additional Sun Artifacts}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Excavated Chests contain additional Sun Artifacts}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13573
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters have {0}% chance to drop an additional Abyssal Jewel}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters drop an additional Abyssal Jewel}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13595
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters have {0}% chance to drop an additional Sacrifice Fragment}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters drop an additional Sacrifice Fragment}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13599
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters have {0}% chance to drop an additional Oil}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters drop an additional Oil}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13593
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters have {0}% chance to drop additional Breach Splinters}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters drop additional Breach Splinters}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      8464
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters have {0}% chance to drop [Corrupted] Items}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters drop [Corrupted] Items}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13569
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters have {0}% chance to drop additional Currency Items}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters drop additional Currency Items}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13601
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters have {0}% chance to drop additional Simulacrum Splinters}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters drop additional Simulacrum Splinters}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13571
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters have {0}% chance to drop an additional Divination Card}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters drop an additional Divination Card}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13568
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters have {0}% chance to drop an additional Enchanted Item}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters drop an additional Enchanted Item}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13594
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters have {0}% chance to drop an additional Essence}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters drop an additional Essence}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13596
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters have {0}% chance to drop an additional Fossil}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters drop an additional Fossil}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13608
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters have {0}% chance to drop an additional Fractured Item}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters drop an additional Fractured Item}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      2131
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Items dropped by Runic Monsters are fully Linked}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13567
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters have {0}% chance to drop an additional valuable Gem}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters drop an additional valuable Gem}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13575
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters have {0}% chance to drop an additional Gem}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters drop an additional Gem}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13592
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters have {0}% chance to drop additional Currency Shards}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters drop additional Currency Shards}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13602
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters have {0}% chance to drop an additional Heist Contract}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters drop an additional Heist Contract}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13570
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters have {0}% chance to drop an additional Incubator}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters drop an additional Incubator}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13606
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters have {0}% chance to drop an additional Influenced Item}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters drop an additional Influenced Item}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13598
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters have {0}% chance to drop additional Legion Splinters}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters drop additional Legion Splinters}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13566
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters have {0}% chance to drop an additional Map}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters drop an additional Map}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13600
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters have {0}% chance to drop an additional Catalyst}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters drop an additional Catalyst}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13603
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters have {0}% chance to drop an additional Rare Armour Item}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters drop an additional Rare Armour Item}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13604
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters have {0}% chance to drop an additional [Rarity|Rare] [Jewellery] Item}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters drop an additional [Rarity|Rare] [Jewellery] Item}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13605
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters have {0}% chance to drop an additional [Rarity|Rare] Weapon}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters drop an additional Rare Weapon}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13572
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters have {0}% chance to drop an additional Scarab}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters drop an additional Scarab}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13597
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters have {0}% chance to drop an additional Stacked Deck}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters drop an additional Stacked Deck}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13576
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters have {0}% chance to drop an additional Talisman}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Runic Monsters drop an additional Talisman}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13574
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters have {0}% chance to drop an additional [Rarity|Unique] Item}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters drop an additional [Rarity|Unique] Item}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13588
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters have {0}% chance to drop additional Broken Circle Artifacts}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters drop additional Broken Circle Artifacts}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13589
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters have {0}% chance to drop additional Black Scythe Artifacts}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters drop additional Black Scythe Artifacts}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13590
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters have {0}% chance to drop additional Order Artifacts}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters drop additional Order Artifacts}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13591
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 99
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters have {0}% chance to drop additional Sun Artifacts}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": 100,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters drop additional Sun Artifacts}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      22331
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters drop other Items instead of Armour}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      22332
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters drop other Items instead of Jewellery}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      22330
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters drop other Items instead of Weapons}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13556
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{{0}% increased Quantity of Artifacts dropped by Monsters}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{{0}% reduced Quantity of Artifacts dropped by Monsters}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13558
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{{0}% increased Quantity of [ContainsExpedition|Expedition] [Logbook|Logbooks] dropped by [Runic] Monsters}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{{0}% reduced Quantity of [ContainsExpedition|Expedition] [Logbook|Logbooks] dropped by [Runic] Monsters}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      8464
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Items dropped by Monsters have {0}% chance to be Corrupted}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      26886
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Contains an [AzmeriSpirit|Azmeri Spirit]}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      26884
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Monsters have 20% increased [MonsterEffectiveness|Effectiveness]}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      26960
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Blessed by Kaom}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      26885
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Adds a random runeshape to all monsters}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      13644
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{[Runic] Monsters are Duplicated}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      16591
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Monsters spawn with an additional {0}% of Life missing}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      1029
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{{0}% increased Pack size}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "<enchanted>{{{0}% reduced Pack size}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      1031
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{{0}% increased number of Rare Monsters}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      22508
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Monsters have +{0}% chance to Coalesce Corruption}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      19879
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "DivideByOneHundred"
+        ],
+        "String": "<enchanted>{{{0}% increased Quantity of Items Dropped by Monsters}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "DivideByOneHundred"
+        ],
+        "String": "<enchanted>{{{0}% reduced Quantity of Items Dropped by Monsters}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      19877
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "DivideByOneHundred"
+        ],
+        "String": "<enchanted>{{{0}% increased Rarity of Items Dropped by Monsters}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "DivideByOneHundred"
+        ],
+        "String": "<enchanted>{{{0}% reduced Rarity of Items Dropped by Monsters}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      1030
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{{0}% increased number of Magic Monsters}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      24372
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Monsters have {0}% increased [MonsterEffectiveness|Effectiveness]}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "<enchanted>{{Monsters have {0}% reduced [MonsterEffectiveness|Effectiveness]}}"
+      }
+    ]
+  },
+  {
+    "Stats": [
+      11
+    ],
+    "Sections": [
+      {
+        "StatRanges": [
+          {
+            "Item1": 1,
+            "Item2": 2147483647
+          }
+        ],
+        "StatConversionTypes": [
+          "NoFunction"
+        ],
+        "String": "<enchanted>{{Monsters grant {0}% increased Experience}}"
+      },
+      {
+        "StatRanges": [
+          {
+            "Item1": -2147483648,
+            "Item2": -1
+          }
+        ],
+        "StatConversionTypes": [
+          "Negate"
+        ],
+        "String": "<enchanted>{{Monsters grant {0}% reduced Experience}}"
+      }
+    ]
+  }
+]
